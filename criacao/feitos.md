@@ -1,78 +1,32 @@
 ---
 layout: default
-title: Grandes Feitos
+title: Grandes Feitos e Progressão
 parent: Personagens
-nav_order: 4
+nav_order: 5
 ---
 
-## **Grandes Feitos**
+# Grandes Feitos e Progressão
 
-Grandes Feitos representam momentos em que o personagem **ultrapassou seus próprios limites** e passou a agir de uma forma única.
+## Grandes Feitos
 
-Eles são:
+**Grandes Feitos** são ações que só aquele personagem poderia fazer daquela maneira. Cada um tem:
 
-- habilidades exclusivas do personagem
-    
-- criadas a partir da narrativa da campanha
-    
-- expressões diretas de quem o personagem se tornou
-    
+- um **Gatilho** específico e mensurável (por exemplo, *"no Reagir, superei a meta por 1"*);
+- um **Efeito** imediato e concreto.
 
-Cada Grande Feito possui:
+Nesta versão:
 
-- **Gatilho** – uma condição **específica e mensurável**
-    
-- **Efeito** – um feito imediato, sem rolagem
-    
+- **Máximo de 2** por personagem;
+- Podem ser usados **uma vez por cena**;
+- O efeito favorece **utilidade e sobrevivência, nunca dano direto**.
 
-Grandes Feitos **não concedem bônus numéricos**, dados extras ou modificadores permanentes.  
-Eles existem para permitir ações que **só aquele personagem poderia fazer daquela maneira**.
-
-Se o jogador escrever um personagem com historia envolvendo narrativa, o narrador pode optar por deixar o jogador começar com um Grande Feito baseado na historia do personagem
+Grandes Feitos costumam nascer de testes com **dados voláteis**, porque o sistema recompensa quem se arrisca. Ao atingir o limite de feitos, o jogador pode escolher **apagar um feito antigo e criar um novo**, ou **melhorar um já existente**.
 
 ---
 
-### Definindo o Gatilho
+## Progressão
 
-O gatilho **não pode ser genérico** nem ativar automaticamente.
+O personagem cresce ligado ao que ele fez ou ao que lhe custou. **Não há nível nem pontos de experiência.**
 
-<span style="color: LightBlue">O que não fazer:</span>
-
-> Como o Grande Feito foi criado em uma reação de defesa, sempre que eu fizer uma defesa o gatilho é ativado.
-
-<span style="color: LightBlue">O que fazer:</span>
-
-> No teste de defesa, eu superei a quantidade necessária de sucessos por um. Sempre que isso ocorrer, o gatilho é ativado.
-
-O gatilho deve deixar claro **quando** e **por que** o feito acontece.
-
----
-
-### Definindo o Efeito
-
-O efeito deve ser **imediato e concreto**, nunca um estado contínuo ou bônus abstrato.
-
-<span style="color: LightBlue">O que não fazer:</span>
-
-> O gatilho foi ativado, então eu derroto o inimigo.  
-> O gatilho foi ativado, então eu ganho +1 dado para todos os ataques da cena.
-
-<span style="color: LightBlue">O que fazer:</span>
-
-> O gatilho foi ativado, então eu causo dano direto baseado em Brutalidade.  
-> O gatilho foi ativado, então eu me recupero de danos de Integridade simples.  
-> O gatilho foi ativado, então minha reação se transforma em um contra-ataque.
-
-Grandes Feitos **resolvem momentos**, não cenas inteiras.
-
----
-
-### Limites e Evolução
-
-Cada personagem pode ter até **4 Grandes Feitos**.
-
-Quando atingir o requisito para criar um novo, o jogador deve escolher:
-
-- manter os existentes e **não criar o novo**, ou
-    
-- **substituir** um Grande Feito antigo pelo novo
+- **Grandes Feitos (crescimento qualitativo):** Quando o jogador usa um Feito de um modo que muda a cena, e o narrador reconhece isso, o Feito pode **evoluir**: o gatilho ou o efeito se amplia em uma linha (por exemplo, *"estabilizo um aliado sem teste"* passa a valer para *"qualquer aliado Perto"*). Um Feito evoluído continua contando como o mesmo, dentro do limite de 2.
+- **Marcas (o que quebrou e o que endureceu):** Alteram o personagem narrativamente e podem gerar efeitos extras em dados (+1/-1) mediante acordo entre jogador e narrador (veja [Marcas]({{ '/criacao/marcas/' | relative_url }})).

@@ -2,9 +2,9 @@
 layout: home
 ---
 
-# Arquivos da Cidade
+# Shaped by the Oath – Engine (v3.1)
 
-Bem-vindo à documentação oficial do sistema.
+Shaped by the Oath é um sistema focado em tensão, expressão e consequência, criado para o universo de Nova Gália. Personagens lutam para entender quem são e o que vão se tornar.
 
 ## Sistema
 
@@ -12,26 +12,27 @@ Bem-vindo à documentação oficial do sistema.
 
 ### Mecânicas
 - [Testes]({{ '/mecanicas/testes/' | relative_url }})
-- [Dados Volateis e Desespero]({{ '/mecanicas/volatil/' | relative_url }})
-- [Criticos]({{ '/mecanicas/critico/' | relative_url }})
+- [Dados Voláteis e Desespero]({{ '/mecanicas/volatil/' | relative_url }})
+- [Resultados Críticos]({{ '/mecanicas/critico/' | relative_url }})
+- [Probabilidades]({{ '/mecanicas/probabilidades/' | relative_url }})
 
 ### Personagens
-- [Características]({{ '/criacao/caracteristicas/' | relative_url }})
-- [Integridade e Stress]({{ '/criacao/integridadeStress/' | relative_url }})
-- [Reduzindo Stress]({{ '/criacao/reduzindoStress/' | relative_url }})
-- [Grandes Feitos]({{ '/criacao/feitos/' | relative_url }})
+- [Atributos]({{ '/criacao/atributos/' | relative_url }})
+- [Stress]({{ '/criacao/stress/' | relative_url }})
+- [Reduzindo Stress e Vícios]({{ '/criacao/reduzindoStress/' | relative_url }})
 - [Marcas]({{ '/criacao/marcas/' | relative_url }})
+- [Grandes Feitos e Progressão]({{ '/criacao/feitos/' | relative_url }})
 - [Reputação]({{ '/criacao/reputacao/' | relative_url }})
 - [Recursos]({{ '/criacao/recursos/' | relative_url }})
 
 ### Conflitos
+- [Estados Físicos e Condições]({{ '/conflito/estados/' | relative_url }})
+- [Combate]({{ '/conflito/combate/' | relative_url }})
+- [Investigação e Relógios]({{ '/conflito/investigacao/' | relative_url }})
+- [Perseguição e Esconderijo]({{ '/conflito/perseguicao/' | relative_url }})
 - [Sociais]({{ '/conflito/social/' | relative_url }})
 - [Favores]({{ '/conflito/favores/' | relative_url }})
-- [Combate]({{ '/conflito/combate/' | relative_url }})
-- [Relogios]({{ '/conflito/relogios/' | relative_url }})
 
-### Conflitos
-- [Sociais]({% link conflito/social.md %})
-- [Favores]({% link conflito/favores.md %})
-- [Combate]({% link conflito/combate.md %})
-- [Relogios]({% link conflito/relogios.md %})
+### Lendas e Ameaças
+- [Regras de Lendas e Humanos]({{ '/lendas/regras/' | relative_url }})
+- [Preparando e Criando Lendas]({{ '/lendas/preparo/' | relative_url }})

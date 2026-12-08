@@ -13,61 +13,63 @@ Responda em uma frase:
 
 Exemplos:
 
-* Ex-policial que perdeu a fé na justiça.
-* Sucateira que transforma lixo em ferramentas.
-* Enfermeiro que não conseguiu salvar a própria irmã.
+- Ex-policial que perdeu a fé na justiça.
+- Sucateira que transforma lixo em ferramentas.
+- Enfermeiro que não conseguiu salvar a própria irmã.
 
 ---
 
-## 2. Distribua as Características
+## 2. Distribua os Atributos
 
-Escolha:
+Cada personagem tem **4 atributos** (de **0 a 3**). Na distribuição inicial, escolha:
 
-* **1 característica em 3**
-* **3 características em 2**
-* **5 características em 1**
+- **2 atributos em nível 2**
+- **2 atributos em nível 1**
 
-### Características
-
-| Característica | Função                         |
-| -------------- | ------------------------------ |
-| Engenhosidade  | Construir, improvisar, adaptar |
-| Constituição   | Resistência física             |
-| Resiliência    | Resistência emocional          |
-| Perspicácia    | Investigar e perceber          |
-| Brutalidade    | Lutar e intimidar              |
-| Agilidade      | Movimento e acrobacias         |
-| Precisão       | Tiros e controle fino          |
-| Reflexo        | Reações e defesa               |
-| Suporte        | Recursos e primeiros socorros  |
+| Atributo | Função |
+| --- | --- |
+| **Vigor** | Força, resistência à dor, violência direta, esforço físico e venenos |
+| **Destreza** | Agilidade, precisão, reflexo e controle fino do corpo |
+| **Intelecto** | Percepção, investigação, improviso, engenhosidade e primeiros socorros |
+| **Vontade** | Sangue-frio, convicção, resistência a medo e trauma, e capacidade de convencer |
 
 ---
 
-## 3. Defina sua Integridade
+## 3. Defina seu Stress
 
-Baseada na Constituição:
+O relógio de Stress tem **4 + (Vontade × 2)** segmentos:
 
-| Constituição | Integridade |
-| ------------ | ----------- |
-| 1            | 4           |
-| 2            | 5           |
-| 3            | 6           |
-
----
-
-## 4. Defina seu Stress
-
-Baseado na Resiliência:
-
-| Resiliência | Stress |
-| ----------- | ------ |
-| 1           | 4      |
-| 2           | 5      |
-| 3           | 6      |
+| Vontade | Stress |
+| --- | --- |
+| 1 | 6 |
+| 2 | 8 |
+| 3 | 10 |
 
 ---
 
-## 5. Escolha uma Reputação
+## 4. Anote seus Relógios Físicos
+
+Não existe pontuação de vida; seu personagem começa no estado **Saudável**. Anote o tamanho dos relógios para caso entre em combate:
+
+- **Relógio de Briga:** **Vigor + 1** segmentos
+- **Relógio de Ferimento:** **3 + Vigor** segmentos
+
+---
+
+## 5. Defina seus Recursos
+
+Sua capacidade máxima de **Recursos** é **3 + Intelecto**:
+
+| Intelecto | Recursos |
+| --- | --- |
+| 0 | 3 |
+| 1 | 4 |
+| 2 | 5 |
+| 3 | 6 |
+
+---
+
+## 6. Escolha uma Reputação
 
 ### Nas ruas ou profissão
 
@@ -75,9 +77,9 @@ Como as pessoas do seu meio conhecem você?
 
 Exemplos:
 
-* "Aquele que sempre cumpre a palavra."
-* "O melhor sucateiro do bairro."
-* "O cobrador mais cruel da cidade."
+- "Aquele que sempre cumpre a palavra."
+- "O melhor sucateiro do bairro."
+- "O cobrador mais cruel da cidade."
 
 ### Vida pessoal
 
@@ -85,26 +87,19 @@ Como pessoas próximas enxergam você?
 
 Exemplos:
 
-* "Sempre disposto a ajudar."
-* "Nunca deixa ninguém se aproximar."
-* "Protege os seus acima de tudo."
+- "Sempre disposto a ajudar."
+- "Nunca deixa ninguém se aproximar."
+- "Protege os seus acima de tudo."
 
 ---
 
-## 6. Defina um Vício (Opcional)
+## 7. Defina um Vício (Opcional)
 
 Algo que ajuda seu personagem a esquecer os problemas.
 
-Exemplos:
-
-* Álcool
-* Jogos
-* Trabalho
-* Adrenalina
-* Medicamentos
+Exemplos: Álcool, Jogos, Trabalho, Adrenalina, Medicamentos.
 
 ---
-
 
 ## Exemplo Completo
 
@@ -112,26 +107,21 @@ Exemplos:
 
 **Conceito:** Ex-investigadora obcecada por casos não resolvidos.
 
-**Características**
+**Atributos:**
 
-* Perspicácia 3
-* Resiliência 2
-* Precisão 2
-* Engenhosidade 2
-* Constituição 1
-* Agilidade 1
-* Reflexo 1
-* Suporte 1
+- **Intelecto:** 2
+- **Vontade:** 2
+- **Vigor:** 1
+- **Destreza:** 1
 
-**Integridade:** 4
+**Stress:** 8 (`4 + 2 × 2`)
 
-**Stress:** 5
+**Estado:** Saudável (Relógio de Briga: 2 | Relógio de Ferimento: 4)
+
+**Recursos:** 5 (`3 + 2`)
 
 **Reputação Profissional:** "A mulher que sempre encontra uma pista."
 
 **Reputação Pessoal:** "Não sabe desistir."
 
 **Vício:** Café e trabalho excessivo.
-
-[Ficha Editavel](https://drive.google.com/file/d/1QAz9Za0GJ-hUlBBWVTSRgSAKO7jg0XsI/view?usp=sharing)
-

@@ -1,46 +1,24 @@
 ---
 layout: default
-title: Reduzindo Stress
+title: Reduzindo Stress e Vícios
 parent: Personagens
 nav_order: 3
 ---
 
-### Reduzindo Stress
+# Reduzindo Stress e Vícios
 
-Você vive **pela** sua comunidade — e ela vive **através** de você.  
-Depois de um dia sufocante, de escolhas erradas, de imagens que insistem em não desaparecer…  
-às vezes, **esquecer** não é apenas um desejo. É uma necessidade.
+## Reduzindo Stress
 
-Ao participar de:
+Uma vez por sessão, o jogador pode declarar **Relaxar** (festa, conversa honesta, aposta, refúgio, saciar um vício):
 
-- **Festas**
-    
-- **Apostas**
-    
-- **Contato pessoal**
-    
-- **Satisfazer um Vício**
-	
+- **Reduz 1 Stress** imediatamente;
+- Ele pode rolar **Vontade + Vontade** — cada sucesso reduz **1 Stress adicional**.
 
-Uma vez por sessão você pode declarar **Relaxar**
+---
 
-Você pode realizar um **Teste de Resiliência**.  
-Cada **sucesso** concede **+1 ponto adicional de Stress reduzido**.
+## Vícios
 
-A comunidade oferece alívio, mas cobra presença.  
-O corpo relaxa. A mente cede. A Bruma observa.
+**Vícios** são atalhos perigosos.
 
-### Vícios
-
-**Vícios** são atalhos perigosos.  
-Eles prometem silêncio, anestesia, esquecimento —  
-mas sempre cobram o preço depois.
-
-A cada **1 hora em tempo real**, personagens que possuam **Vícios** 
-caso o personagem não sacie seu vício nesse espaço de tempo, devem realizar um **Teste de Resiliência**.
-
-- **Falha:** o personagem tem seu **Stress aumentado em 1**.
-    
-
-O alívio é imediato.  
-A dívida, inevitável.
+- O personagem testa **Vontade + Vigor** quando passa uma noite sem saciar o vício ou quando enfrenta uma situação que o estimula.
+- **Falhando**, ganha **1 Stress**.

@@ -1,16 +1,11 @@
 ---
 layout: default
-title: Criticos
+title: Resultados Críticos
 parent: Mecânicas
 nav_order: 3
 ---
-## Resultados Críticos
 
-- **Menos de 0 sucessos:** desastre narrativo
-    
-- **Mais de 3 sucessos:** resultado excepcional
-    
+# Resultados Críticos
 
-Em situações relevantes, sob risco real ou grande tensão, o narrador pode permitir que um resultado excepcional **dê origem a um Grande Feito**.
-
-> Nem todo sucesso excepcional cria um Grande Feito — apenas aqueles que representam uma mudança clara na forma como o personagem age ou é percebido.
+- **Desastre (menos de 0 sucessos):** só acontece quando dados voláteis falhos removem sucessos de um teste que já tinha 0. A situação piora narrativamente.
+- **Excepcional (mais sucessos do que dados):** pode dar origem a um **Grande Feito**, se representar uma mudança clara na forma como o personagem age. Normalmente exige dados voláteis: é o preço de arriscar para conseguir algo grande.
