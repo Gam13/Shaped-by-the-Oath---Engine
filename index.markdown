@@ -8,7 +8,7 @@ Shaped by the Oath é um sistema focado em tensão, expressão e consequência, 
 
 ## Sistema
 
-- [Criação Rápida de Personagem]({{ '/quick/' | relative_url }})
+- [Guia de Jogo Rápido]({{ '/quick/' | relative_url }})
 
 ### Mecânicas
 - [Testes]({{ '/mecanicas/testes/' | relative_url }})
