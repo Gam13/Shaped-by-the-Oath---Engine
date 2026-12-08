@@ -58,9 +58,10 @@ Antes de rolar os dados, você pode transformar quantos dados quiser em **volát
 
 #### Desespero (insistir depois de falhar)
 Se você falhou no teste, pode recorrer ao **Desespero**:
-1. Jogue **cara ou coroa** em sequência: **cara** dá **+1 sucesso** e você joga de novo; **coroa** encerra a tentativa.
+1. Jogue **cara ou coroa** em sequência: **cada vitória** dá **+1 sucesso** e você joga de novo; **falhar** encerra a tentativa.
 2. Se terminar sem atingir os sucessos exigidos, você ganha **Stress igual aos sucessos que ainda faltam** e a situação se complica.
 3. Os sucessos se acumulam e você pode pedir outra sequência se ainda quiser passar — pagando novo Stress se falhar de novo.
+4. Dados voláteis usados nos testes originais dão tentativas gratuitas igual aos dados convertidos
 
 *(Mais detalhes em [Testes]({{ '/mecanicas/testes/' | relative_url }}) e [Dados Voláteis e Desespero]({{ '/mecanicas/volatil/' | relative_url }}).)*
 
